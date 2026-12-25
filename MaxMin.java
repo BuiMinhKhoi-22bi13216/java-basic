@@ -7,14 +7,13 @@ public class MaxMin {
                 max = score[i];
             }
         }
-        System.out.println("Max mới là: " + max);
-
         int min = score[0];
         for(int j = 0; j < score.length; j++) {
             if (score[j] < min) {
                 min = score[j];
             }
         }
+        System.out.println("Max mới là: " + max);
         System.out.println("Min mới là: " + min);
 
     }
